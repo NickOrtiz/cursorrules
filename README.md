@@ -9,9 +9,9 @@ It complements a company MCP (Model Context Protocol) by focusing on:
 ## Usage
 
 Clone or curl this file into any project:
-```bash
-curl -O https://raw.githubusercontent.com/nickortiz/cursorrules/main/.cursorrules```
+
+```curl -O https://raw.githubusercontent.com/nickortiz/cursorrules/main/.cursorrules```
 
 Or add as a Git submodule:
 
-```git submodule add https://github.com/YOUR-USERNAME/cursorrules.git```
+```git submodule add https://github.com/nickortiz/cursorrules.git```
